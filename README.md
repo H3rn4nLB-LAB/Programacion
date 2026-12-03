@@ -134,3 +134,20 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de programaci
 |[Ejercicio 22](./Tema_7/SueldoMayorMenor.java)| Ejercicio para mostrar el empleado que gana más sueldo y el que gana menos|
 |[Ejercicio 23](./Tema_7/GestorDeStock.java)| Ejercicio para simular el gestor de stock de una tienda |
 |[Ejercicio 24](./Tema_7/GestorDeNotas.java)| Ejercicio para simular el gestor de notas de una clase |
+
+
+
+
+## Tema 8: Matrices multidimensionales (Matrices)
+
+| Ejercicio | Descripción |
+|-----------|-------------|
+|[Ejercicio 1](./Tema_8/Matriz.java)| Ejercicio para rellenar y mostrar una matriz bidimensional (2x2) |
+|[Ejercicio 2](./Tema_8/MatrizSuma.java)| Ejercicio para calcular la suma de todos los elementos de una matriz |
+|[Ejercicio 3](./Tema_8/MatrizMayorMenor.java)| Ejercicio para mostrar en una matriz el numero mayor, el numero menor y sus posiciones |
+|[Ejercicio 4](./Tema_8/MatrizSumaFilasColumnas.java)| Ejercicio para calcular la suma de las filas, la suma de las columnas y la suma total de una matriz |
+|[Ejercicio 5](./Tema_8/MatrizTraspuesta.java)| Ejercicio para generar una matriz traspuesta |
+|[Ejercicio 6](./Tema_8/MatrizDiagonales.java)| Ejercicio para mostrar en una matriz la diagonal principal, la diagonal secundaria y la suma de cada diagonal |
+|[Ejercicio 7](./Tema_8/MatrizSimetrica.java)| Ejercicio para comprobar si una matriz es simétrica |
+|[Ejercicio 8](./Tema_8/MatrizParesImpares.java)| Ejercicio para mostrar en una matriz de números generados aleatoriamente cuantos números pares e impares hay y el porcentaje de números pares respecto al total |
+|[Ejercicio 9](./Tema_8/ProductoMatrices.java)| Ejercicio para calcular el producto de dos matrices |
