@@ -155,5 +155,5 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de programaci
 |[Ejercicio 11](./Tema_8/GestorNotas.java)| Ejercicio para simular un gestor de notas de los alumnos de una academia |
 |[Ejercicio 12](./Tema_8/GestorAsientosCine.java)| Ejercicio para simular un gestor de asientos de una sala de cine |
 |[Ejercicio 13](./Tema_8/GestorTemperaturas.java)| Ejercicio para simular un gestor de temperaturas de tres ciudades durante una semana  |
-|[Ejercicio 8](./Tema_8/GestorAlmacenes.java)| Ejercicio para simular un gestor de almacenes usando una matriz tridimensional |
-|[Ejercicio 9](./Tema_8/EdificioInteligente.java)| Ejercicio para simular un gestor de luminosidad de un edificio usando una matriz tridimensional |
+|[Ejercicio 14](./Tema_8/GestorAlmacenes.java)| Ejercicio para simular un gestor de almacenes usando una matriz tridimensional |
+|[Ejercicio 15](./Tema_8/EdificioInteligente.java)| Ejercicio para simular un gestor de luminosidad de un edificio usando una matriz tridimensional |
