@@ -160,9 +160,9 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de programaci
 
 
 
-## Proyecto primera evaluación
+# Proyecto primera evaluación
 
-# Gestor de temperaturas: 
+## Gestor de temperaturas: 
 Almacenar las temperaturas registradas durante una semana. El programa debe calcular la temperatura media, identificar la máxima y la mínima y mostrar los días en los que se han superado determinados valores.
 
 | Clase | Descripción |
