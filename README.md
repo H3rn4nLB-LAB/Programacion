@@ -157,3 +157,10 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de programaci
 |[Ejercicio 13](./Tema_8/GestorTemperaturas.java)| Ejercicio para simular un gestor de temperaturas de tres ciudades durante una semana  |
 |[Ejercicio 14](./Tema_8/GestorAlmacenes.java)| Ejercicio para simular un gestor de almacenes usando una matriz tridimensional |
 |[Ejercicio 15](./Tema_8/EdificioInteligente.java)| Ejercicio para simular un gestor de luminosidad de un edificio usando una matriz tridimensional |
+
+
+
+## Proyecto primera evaluación
+
+# Gestor de temperaturas: Almacenar las temperaturas registradas durante una semana. El programa debe calcular la temperatura media, identificar la máxima y la mínima y mostrar los días en los que se han superado determinados valores.
+
