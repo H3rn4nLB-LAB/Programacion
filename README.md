@@ -151,3 +151,9 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de programaci
 |[Ejercicio 7](./Tema_8/MatrizSimetrica.java)| Ejercicio para comprobar si una matriz es simétrica |
 |[Ejercicio 8](./Tema_8/MatrizParesImpares.java)| Ejercicio para mostrar en una matriz de números generados aleatoriamente cuantos números pares e impares hay y el porcentaje de números pares respecto al total |
 |[Ejercicio 9](./Tema_8/ProductoMatrices.java)| Ejercicio para calcular el producto de dos matrices |
+|[Ejercicio 10](./Tema_8/TresEnRaya.java)| Ejercicio para simular un juego de tres en raya con una matriz de 3x3 |
+|[Ejercicio 11](./Tema_8/GestorNotas.java)| Ejercicio para simular un gestor de notas de los alumnos de una academia |
+|[Ejercicio 12](./Tema_8/GestorAsientosCine.java)| Ejercicio para simular un gestor de asientos de una sala de cine |
+|[Ejercicio 13](./Tema_8/GestorTemperaturas.java)| Ejercicio para simular un gestor de temperaturas de tres ciudades durante una semana  |
+|[Ejercicio 8](./Tema_8/GestorAlmacenes.java)| Ejercicio para simular un gestor de almacenes usando una matriz tridimensional |
+|[Ejercicio 9](./Tema_8/EdificioInteligente.java)| Ejercicio para simular un gestor de luminosidad de un edificio usando una matriz tridimensional |
