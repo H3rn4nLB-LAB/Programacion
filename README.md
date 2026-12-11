@@ -165,3 +165,8 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de programaci
 # Gestor de temperaturas: 
 Almacenar las temperaturas registradas durante una semana. El programa debe calcular la temperatura media, identificar la máxima y la mínima y mostrar los días en los que se han superado determinados valores.
 
+| Clase | Descripción |
+|-----------|-------------|
+|[Clase Temperatura](./GestorTemperaturas/Temperatura.java)| Clase que gestiona las temperaturas registradas durante la semana |
+|[Clase Menu](./GestorTemperaturas/Menu.java)| Clase que muestra el menu del programa e imprime los resultados |
+|[Clase Main](./GestorTemperaturas/Main.java)| Clase que controla el funcionamiento general de la aplicacion mediante un menu de opciones  |
