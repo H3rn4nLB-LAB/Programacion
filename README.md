@@ -173,3 +173,7 @@ Almacenar las temperaturas registradas durante una semana. El programa debe calc
 |[Clase Menu](./GestorTemperaturas/Menu.java)| Clase que muestra el menu del programa e imprime los resultados |
 |[Clase Main](./GestorTemperaturas/Main.java)| Clase que controla el funcionamiento general de la aplicacion mediante un menu de opciones  |
 |[Informe](./GestorTemperaturas/ProyectoProgramación.odt)| Documento con la información, pruebas de compilación y enlace al vídeo del proyecto  |
+
+
+# Segunda evaluación
+
